@@ -1,15 +1,15 @@
 {
-  "updated_utc": "2026-11-30 11:22:06",
+  "updated_utc": "2026-11-30 12:22:47",
   "alive": true,
   "state": "active",
-  "uptime_hours": 143.7,
+  "uptime_hours": 144.7,
   "open_positions": 6,
   "trades_today": 0,
   "daily_pnl_usd": 0.0,
-  "realized_pnl_usd": -8437.39,
-  "unrealized_pnl_usd": -2422.09,
-  "total_pnl_usd": -10859.48,
-  "equity_usd": 57625.51,
+  "realized_pnl_usd": -8437.38,
+  "unrealized_pnl_usd": -2421.21,
+  "total_pnl_usd": -10858.59,
+  "equity_usd": 57626.4,
   "market_trend": "neutral",
   "positions": [
     {
@@ -22,35 +22,35 @@
       "symbol": "EFA",
       "side": "buy",
       "qty": 72.2277,
-      "unrealized_usd": -259.2
+      "unrealized_usd": -269.32
     },
     {
       "symbol": "IWM",
       "side": "buy",
       "qty": 21.3611,
-      "unrealized_usd": -135.73
+      "unrealized_usd": -137.66
     },
     {
       "symbol": "SPY",
       "side": "buy",
       "qty": 17.8681,
-      "unrealized_usd": -615.97
+      "unrealized_usd": -626.69
     },
     {
       "symbol": "USO",
       "side": "buy",
       "qty": 37.8381,
-      "unrealized_usd": -579.96
+      "unrealized_usd": -592.45
     },
     {
       "symbol": "UUP",
       "side": "buy",
       "qty": 469.7986,
-      "unrealized_usd": 452.97
+      "unrealized_usd": 489.1
     }
   ],
   "journal_pnl_usd": 267.19,
-  "journal_gap_usd": -8704.58,
+  "journal_gap_usd": -8704.57,
   "broker_fees_usd": 6299.82,
   "broker_fee_entries": 9595
 }
