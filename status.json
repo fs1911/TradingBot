@@ -1,22 +1,22 @@
 {
-  "updated_utc": "2026-12-08 06:33:22",
+  "updated_utc": "2026-12-08 07:34:07",
   "alive": true,
   "state": "active",
-  "uptime_hours": 330.9,
+  "uptime_hours": 331.9,
   "open_positions": 2,
   "trades_today": 0,
   "daily_pnl_usd": 0.0,
   "realized_pnl_usd": -10466.07,
-  "unrealized_pnl_usd": -339.79,
-  "total_pnl_usd": -10805.86,
-  "equity_usd": 57679.13,
+  "unrealized_pnl_usd": -327.94,
+  "total_pnl_usd": -10794.01,
+  "equity_usd": 57690.98,
   "market_trend": "neutral",
   "positions": [
     {
       "symbol": "USO",
       "side": "buy",
       "qty": 59.2734,
-      "unrealized_usd": -891.42
+      "unrealized_usd": -879.57
     },
     {
       "symbol": "UUP",
