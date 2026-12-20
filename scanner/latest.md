@@ -1,10 +1,10 @@
-# Yuh-Scanner 2026-12-19
+# Yuh-Scanner 2026-12-20
 
 42 🟢 · 136 🟡 · 177 🔴 of 355
 
 | | name | symbol | type | reasons |
 |---|---|---|---|---|
-| 🟢 | Algorand | ALGO-USD | crypto | Trend intakt (+11 % zur 200-Tage-Linie) |
+| 🟢 | Algorand | ALGO-USD | crypto | Trend intakt (+18 % zur 200-Tage-Linie) |
 | 🟢 | Banque Cantonale de Genève | BCGE.SW | stock | Trend intakt (+5 % zur 200-Tage-Linie); Marktlage ok; Momentum: stärker als 91 % der gescannten Aktien |
 | 🟢 | Bayer | BAYN.DE | stock | Trend intakt (+20 % zur 200-Tage-Linie); Marktlage ok; Momentum: stärker als 92 % der gescannten Aktien |
 | 🟢 | Bell | BELL.SW | stock | Trend intakt (+21 % zur 200-Tage-Linie); Marktlage ok; Momentum: stärker als 72 % der gescannten Aktien |
@@ -188,7 +188,7 @@
 | 🔴 | ABB | ABBN.SW | stock | Trend gebrochen (-10 % zur 200-Tage-Linie); Marktlage ok; Momentum: stärker als 62 % der gescannten Aktien |
 | 🔴 | ASML | ASML.AS | stock | Trend gebrochen (-5 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Rückkauf -2.0 % Aktien in 12 M 👍; Momentum: stärker als 88 % der gescannten Aktien |
 | 🔴 | AT&T | T | stock | Trend gebrochen (-1 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Rückkauf -4.1 % Aktien in 12 M 👍; Momentum: stärker als 30 % der gescannten Aktien |
-| 🔴 | Aave | AAVE-USD | crypto | Trend gebrochen (-13 % zur 200-Tage-Linie) |
+| 🔴 | Aave | AAVE-USD | crypto | Trend gebrochen (-15 % zur 200-Tage-Linie) |
 | 🔴 | Accelleron | ACLN.SW | stock | Trend gebrochen (-7 % zur 200-Tage-Linie); Marktlage ok; Momentum: stärker als 49 % der gescannten Aktien |
 | 🔴 | Adobe | ADBE | stock | Trend gebrochen (-15 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Rückkauf -6.3 % Aktien in 12 M 👍; Momentum: stärker als 9 % der gescannten Aktien |
 | 🔴 | Alphabet (Google) | GOOG | stock | Trend gebrochen (-16 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 29 % der gescannten Aktien |
@@ -201,7 +201,7 @@
 | 🔴 | Aryzta | ARYN.SW | stock | Trend gebrochen (-21 % zur 200-Tage-Linie); Marktlage ok; Momentum: stärker als 18 % der gescannten Aktien |
 | 🔴 | Aston Martin | AML.L | stock | Trend gebrochen (-18 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Verwässerung +8.1 % Aktien in 12 M; Momentum: stärker als 5 % der gescannten Aktien |
 | 🔴 | AstraZeneca | AZN | stock | Trend gebrochen (-3 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 37 % der gescannten Aktien |
-| 🔴 | Avalanche | AVAX-USD | crypto | Trend gebrochen (-19 % zur 200-Tage-Linie) |
+| 🔴 | Avalanche | AVAX-USD | crypto | Trend gebrochen (-21 % zur 200-Tage-Linie) |
 | 🔴 | BASF | BAS.DE | stock | Trend gebrochen (-3 % zur 200-Tage-Linie); Marktlage ok; Momentum: stärker als 66 % der gescannten Aktien |
 | 🔴 | BHP | BHP.L | stock | Trend gebrochen (-6 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 63 % der gescannten Aktien |
 | 🔴 | BKW Energie | BKW.SW | stock | Trend gebrochen (-5 % zur 200-Tage-Linie); Marktlage ok; Momentum: stärker als 16 % der gescannten Aktien |
@@ -213,7 +213,7 @@
 | 🔴 | Beyond Meat | BYND | stock | Trend gebrochen (-56 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 0 % der gescannten Aktien |
 | 🔴 | Biontech | BNTX | stock | Trend gebrochen (-9 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 26 % der gescannten Aktien |
 | 🔴 | Birkenstock | BIRK | stock | Trend gebrochen (-30 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Rückkauf -2.1 % Aktien in 12 M 👍; Momentum: stärker als 17 % der gescannten Aktien |
-| 🔴 | Bitcoin | BTC-USD | crypto | Trend gebrochen (-32 % zur 200-Tage-Linie) |
+| 🔴 | Bitcoin | BTC-USD | crypto | Trend gebrochen (-33 % zur 200-Tage-Linie) |
 | 🔴 | Bitcoin Cash | BCH-USD | crypto | Trend gebrochen (-22 % zur 200-Tage-Linie) |
 | 🔴 | Block | XYZ | stock | Trend gebrochen (-1 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Rückkauf -2.8 % Aktien in 12 M 👍; Momentum: stärker als 71 % der gescannten Aktien |
 | 🔴 | Boeing | BA | stock | Trend gebrochen (-24 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 18 % der gescannten Aktien |
@@ -236,12 +236,12 @@
 | 🔴 | Danone | BN.PA | stock | Trend gebrochen (-0 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 28 % der gescannten Aktien |
 | 🔴 | Dell | DELL | stock | Trend gebrochen (-3 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Rückkauf -6.4 % Aktien in 12 M 👍; Momentum: stärker als 99 % der gescannten Aktien |
 | 🔴 | Deutsche Bank | DBK.DE | stock | Trend gebrochen (-2 % zur 200-Tage-Linie); Marktlage ok; Rückkauf -2.2 % Aktien in 12 M 👍; Momentum: stärker als 30 % der gescannten Aktien |
-| 🔴 | Dogecoin | DOGE-USD | crypto | Trend gebrochen (-34 % zur 200-Tage-Linie) |
+| 🔴 | Dogecoin | DOGE-USD | crypto | Trend gebrochen (-35 % zur 200-Tage-Linie) |
 | 🔴 | Dufry | AVOL.SW | stock | Trend gebrochen (-1 % zur 200-Tage-Linie); Marktlage ok; Rückkauf -2.5 % Aktien in 12 M 👍; Momentum: stärker als 40 % der gescannten Aktien |
 | 🔴 | Ebay | EBAY | stock | Trend gebrochen (-6 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Rückkauf -4.7 % Aktien in 12 M 👍; Momentum: stärker als 90 % der gescannten Aktien |
 | 🔴 | Emerging Markets | VDEA.L | etf | Trend gebrochen (-2 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie) |
 | 🔴 | Enphase Energy | ENPH | stock | Trend gebrochen (-42 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 13 % der gescannten Aktien |
-| 🔴 | Ethereum | ETH-USD | crypto | Trend gebrochen (-24 % zur 200-Tage-Linie) |
+| 🔴 | Ethereum | ETH-USD | crypto | Trend gebrochen (-25 % zur 200-Tage-Linie) |
 | 🔴 | Expedia | EXPE | stock | Trend gebrochen (-10 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Rückkauf -4.9 % Aktien in 12 M 👍; Momentum: stärker als 23 % der gescannten Aktien |
 | 🔴 | Exxon Mobil | XOM | stock | Trend gebrochen (-1 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Rückkauf -4.0 % Aktien in 12 M 👍; Momentum: stärker als 86 % der gescannten Aktien |
 | 🔴 | Fedex | FDX | stock | Trend gebrochen (-2 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 87 % der gescannten Aktien |
@@ -277,7 +277,7 @@
 | 🔴 | LVMH | MC.PA | stock | Trend gebrochen (-16 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 9 % der gescannten Aktien |
 | 🔴 | Linde | LIN | stock | Trend gebrochen (-1 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Rückkauf -2.0 % Aktien in 12 M 👍; Momentum: stärker als 69 % der gescannten Aktien |
 | 🔴 | Lindt | LISN.SW | stock | Trend gebrochen (-9 % zur 200-Tage-Linie); Marktlage ok; Momentum: stärker als 14 % der gescannten Aktien |
-| 🔴 | Litecoin | LTC-USD | crypto | Trend gebrochen (-11 % zur 200-Tage-Linie) |
+| 🔴 | Litecoin | LTC-USD | crypto | Trend gebrochen (-12 % zur 200-Tage-Linie) |
 | 🔴 | Lloyds Banking | LLOY.L | stock | Trend gebrochen (-11 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Rückkauf -2.9 % Aktien in 12 M 👍; Momentum: stärker als 36 % der gescannten Aktien |
 | 🔴 | Lucid motors | LCID | stock | Trend gebrochen (-44 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Verwässerung +8.0 % Aktien in 12 M; Momentum: stärker als 1 % der gescannten Aktien |
 | 🔴 | Lululemon | LULU | stock | Trend gebrochen (-25 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 6 % der gescannten Aktien |
@@ -303,7 +303,7 @@
 | 🔴 | Philip Morris | PM | stock | Trend gebrochen (-0 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 73 % der gescannten Aktien |
 | 🔴 | Pinterest | PINS | stock | Trend gebrochen (-4 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 11 % der gescannten Aktien |
 | 🔴 | Plug Power | PLUG | stock | Trend gebrochen (-50 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 4 % der gescannten Aktien |
-| 🔴 | Polkadot | DOT-USD | crypto | Trend gebrochen (-33 % zur 200-Tage-Linie) |
+| 🔴 | Polkadot | DOT-USD | crypto | Trend gebrochen (-34 % zur 200-Tage-Linie) |
 | 🔴 | Puma | PUM.DE | stock | Trend gebrochen (-25 % zur 200-Tage-Linie); Marktlage ok; Momentum: stärker als 51 % der gescannten Aktien |
 | 🔴 | Qualcomm | QCOM | stock | Trend gebrochen (-1 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 29 % der gescannten Aktien |
 | 🔴 | Realty Income | O | stock | Trend gebrochen (-2 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 43 % der gescannten Aktien |
@@ -319,9 +319,9 @@
 | 🔴 | ServiceNow | NOW | stock | Trend gebrochen (-28 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 7 % der gescannten Aktien |
 | 🔴 | Siemens | SIE.DE | stock | Trend gebrochen (-3 % zur 200-Tage-Linie); Marktlage ok; Momentum: stärker als 60 % der gescannten Aktien |
 | 🔴 | Siemens Energy | ENR.DE | stock | Trend gebrochen (-12 % zur 200-Tage-Linie); Marktlage ok; Momentum: stärker als 42 % der gescannten Aktien |
-| 🔴 | Solana | SOL-USD | crypto | Trend gebrochen (-29 % zur 200-Tage-Linie) |
+| 🔴 | Solana | SOL-USD | crypto | Trend gebrochen (-30 % zur 200-Tage-Linie) |
 | 🔴 | Stellantis | STLA | stock | Trend gebrochen (-50 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 1 % der gescannten Aktien |
-| 🔴 | Stellar | XLM-USD | crypto | Trend gebrochen (-31 % zur 200-Tage-Linie) |
+| 🔴 | Stellar | XLM-USD | crypto | Trend gebrochen (-33 % zur 200-Tage-Linie) |
 | 🔴 | Swissquote | SQN.SW | stock | Trend gebrochen (-16 % zur 200-Tage-Linie); Marktlage ok; Momentum: stärker als 12 % der gescannten Aktien |
 | 🔴 | TSMC | TSM | stock | Trend gebrochen (-11 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 80 % der gescannten Aktien |
 | 🔴 | Take Two | TTWO | stock | Trend gebrochen (-5 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 25 % der gescannten Aktien |
@@ -335,7 +335,7 @@
 | 🔴 | Uber | UBER | stock | Trend gebrochen (-16 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 22 % der gescannten Aktien |
 | 🔴 | Ubisoft | UBI.PA | stock | Trend gebrochen (-14 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 10 % der gescannten Aktien |
 | 🔴 | Under Armour | UAA | stock | Trend gebrochen (-28 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 52 % der gescannten Aktien |
-| 🔴 | Uniswap | UNI7083-USD | crypto | Trend gebrochen (-12 % zur 200-Tage-Linie) |
+| 🔴 | Uniswap | UNI7083-USD | crypto | Trend gebrochen (-14 % zur 200-Tage-Linie) |
 | 🔴 | VAT Group | VACN.SW | stock | Trend gebrochen (-18 % zur 200-Tage-Linie); Marktlage ok; Momentum: stärker als 85 % der gescannten Aktien |
 | 🔴 | Vale | VALE | stock | Trend gebrochen (-31 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 18 % der gescannten Aktien |
 | 🔴 | Valiant | VATN.SW | stock | Trend gebrochen (-9 % zur 200-Tage-Linie); Marktlage ok; Momentum: stärker als 45 % der gescannten Aktien |
@@ -349,7 +349,7 @@
 | 🔴 | Wise | WISE | stock | Trend gebrochen (-23 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Momentum: stärker als 12 % der gescannten Aktien |
 | 🔴 | World | VAGX.SW | etf | Trend gebrochen (-1 % zur 200-Tage-Linie); Marktlage ok |
 | 🔴 | X NIKKEI225 | XNJP.SW | etf | Trend gebrochen (-2 % zur 200-Tage-Linie); Marktlage ok |
-| 🔴 | XRP | XRP-USD | crypto | Trend gebrochen (-32 % zur 200-Tage-Linie) |
+| 🔴 | XRP | XRP-USD | crypto | Trend gebrochen (-33 % zur 200-Tage-Linie) |
 | 🔴 | ZKB Gold | ZGLD.SW | etf | Trend gebrochen (-8 % zur 200-Tage-Linie); Marktlage ok |
 | 🔴 | ZKB Silver | ZSIL.SW | etf | Trend gebrochen (-27 % zur 200-Tage-Linie); Marktlage ok |
 | 🔴 | Zoom | ZM | stock | Trend gebrochen (-5 % zur 200-Tage-Linie); Marktlage schwach (Index unter 200-Tage-Linie); Rückkauf -3.3 % Aktien in 12 M 👍; Momentum: stärker als 40 % der gescannten Aktien |
