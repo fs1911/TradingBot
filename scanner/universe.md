@@ -1,4 +1,4 @@
-# Yuh universe (2026-11-12)
+# Yuh universe (2026-12-24)
 
 355 assets with Yahoo prices (290 stocks, 50 ETFs, 15 crypto). Source: neo-banques.ch lists (stocks, ETFs); crypto = selection of large coins.
 
